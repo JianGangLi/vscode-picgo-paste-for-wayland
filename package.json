@@ -1,11 +1,11 @@
 {
-    "name": "vscode-picgo-paste-for-wayland",
-    "displayName": "PicGo Paste For Wayland",
+    "name": "vscode-picgo-paste-adpt-wayland",
+    "displayName": "PicGo Paste Adpt For Wayland",
     "description": "fork from https://github.com/zcyisiee/vscode-picgo-paste ,Upload images and file from clipboard using PicGo when pasting in Markdown files",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "publisher": "lijiangang",
     "license": "MIT",
-    "icon": "icon.jpg",
+    "icon": "logo-512x512.png",
     "repository": {
         "type": "git",
         "url": "https://github.com/JianGangLi/vscode-picgo-paste-for-wayland"
